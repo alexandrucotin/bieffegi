@@ -1,0 +1,51 @@
+{
+  "name": "bieffegi",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "format": "prettier --write .",
+    "payload": "payload",
+    "generate": "payload generate:types && payload generate:importmap",
+    "seed": "payload migrate && NODE_ENV=production payload run src/seed/index.ts",
+    "db": "docker compose up -d --wait",
+    "build:cms": "payload migrate && next build"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "dependencies": {
+    "@payloadcms/db-postgres": "3.97.0",
+    "@payloadcms/live-preview-react": "3.97.0",
+    "@payloadcms/next": "3.97.0",
+    "@payloadcms/translations": "3.97.0",
+    "@payloadcms/ui": "3.97.0",
+    "clsx": "^2.1.1",
+    "graphql": "^16.15.0",
+    "motion": "^15.0.3",
+    "next": "16.5.3",
+    "payload": "3.97.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.3",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  },
+  "type": "module",
+  "engines": {
+    "node": "^24.22.3"
+  }
+}

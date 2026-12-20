@@ -1,0 +1,20 @@
+# Local database for development only. Port 5439, so it never meets other projects.
+name: bieffegi
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: bieffegi-db
+    ports:
+      - '127.0.0.1:5439:5432'
+    environment:
+      POSTGRES_USER: bieffegi
+      POSTGRES_PASSWORD: bieffegi
+      POSTGRES_DB: bieffegi
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U bieffegi']
+      interval: 2s
+      retries: 20
+volumes:
+  db:

@@ -1,0 +1,154 @@
+@import 'tailwindcss' source('../');
+
+/* Design tokens: change colours, sizes and fonts here. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-paper: #eef1f2;
+  --color-ink: #0c1017;
+  --color-muted: #48525a;
+  --color-line: #c6ced3;
+  --color-brand: #1a3c72;
+  --color-accent: #0092e0;
+  --color-link: #0071b3;
+  --color-sky: #a5d8f7;
+  --color-mist: #c3cad0;
+  --color-blow: #b3261e;
+  --color-print: #663388;
+  --color-pack: #2c7a1f;
+  --color-todo: #7a4a00;
+  --color-todo-bg: #fff1d6;
+
+  --font-sans: var(--font-archivo), Arial, sans-serif;
+  --font-motto: var(--font-cardo), Georgia, serif;
+
+  --breakpoint-*: initial;
+  --breakpoint-desk: 821px;
+
+  --text-display: clamp(50px, 8.6vw, 132px);
+  --text-display--line-height: 0.95;
+  --text-display--letter-spacing: -0.045em;
+  --text-display--font-weight: 600;
+  --text-title: clamp(36px, 5vw, 76px);
+  --text-title--line-height: 1.02;
+  --text-title--letter-spacing: -0.035em;
+  --text-title--font-weight: 600;
+  --text-heading: clamp(24px, 2.1vw, 30px);
+  --text-heading--line-height: 1.15;
+  --text-heading--letter-spacing: -0.02em;
+  --text-heading--font-weight: 600;
+  --text-lead: clamp(19px, 1.65vw, 24px);
+  --text-lead--line-height: 1.4;
+  --text-body: 18px;
+  --text-body--line-height: 1.5;
+  --text-small: 16px;
+  --text-small--line-height: 1.5;
+
+  --radius-card: 24px;
+  --shadow-float: 0 6px 28px rgb(12 16 23 / 0.12);
+}
+
+@layer base {
+  html {
+    @apply bg-ink;
+  }
+  body {
+    @apply bg-paper font-sans text-body text-ink;
+  }
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
+
+/* Side margin of every section. */
+@utility px-page {
+  padding-inline: clamp(20px, 5vw, 72px);
+}
+@utility py-section {
+  padding-block: clamp(72px, 8.5vw, 132px);
+}
+@utility gap-section {
+  gap: clamp(36px, 5vw, 72px);
+}
+/* Two columns that stack when there is no room. */
+@utility grid-two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+}
+
+/*
+ * Pinned scene: the section is --screens tall and its content stays in view while scrolling.
+ * With Reduce Motion it is a plain section showing the finished state.
+ */
+@utility pin {
+  position: relative;
+  @media (prefers-reduced-motion: no-preference) {
+    height: calc(100svh * var(--screens));
+  }
+}
+@utility pin-view {
+  position: relative;
+  overflow: hidden;
+  min-height: min(100svh, 860px);
+  @media (prefers-reduced-motion: no-preference) {
+    position: sticky;
+    top: 0;
+    height: 100svh;
+    min-height: 0;
+  }
+}
+
+/* Full-screen phone menu: a circle that opens from the menu button. */
+.menu-panel {
+  visibility: hidden;
+  clip-path: circle(0 at calc(100% - 76px) 52px);
+  transition:
+    clip-path 0.6s cubic-bezier(0.76, 0, 0.24, 1),
+    visibility 0s 0.6s;
+}
+.menu-panel[data-open='true'] {
+  visibility: visible;
+  clip-path: circle(142% at calc(100% - 76px) 52px);
+  transition:
+    clip-path 0.8s cubic-bezier(0.76, 0, 0.24, 1),
+    visibility 0s;
+}
+.menu-link > span {
+  display: block;
+  transform: translateY(115%);
+  transition: transform 0.3s ease-in;
+}
+[data-open='true'] .menu-link > span {
+  transform: none;
+  transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1) calc(0.28s + var(--i) * 0.07s);
+}
+.menu-foot {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.2s,
+    transform 0.3s;
+}
+[data-open='true'] .menu-foot {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.5s 0.62s,
+    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.62s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition: none !important;
+  }
+}

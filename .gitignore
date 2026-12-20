@@ -3,3 +3,15 @@
 /canvas/local/
 /canvas/dist/
 __pycache__/
+
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Photos uploaded from the panel
+/media/
+
+# Local settings and secrets
+.env*
+!.env.example
