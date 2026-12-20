@@ -1,0 +1,21 @@
+<section class="pin" data-k="pin" aria-label="DiBlow" style="--n: 3.6">
+<div class="stk" style="background: #eef1f2; display: flex; flex-direction: column; justify-content: space-between">
+<canvas ref="{{stageRef}}" role="img" aria-label="DiBlow in 3D, trascina per ruotarla" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<div ref="{{tag0}}" class="tag" style="position: absolute; left: 30%; top: 40%; pointer-events: none; transition: opacity .3s"><span style="position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border-radius: 50%; background: #b3261e; border: 2px solid #fff"></span><span style="position: absolute; left: 0; bottom: 2px; width: 1.5px; height: 70px; background: #b3261e"></span><span style="position: absolute; left: -18px; bottom: 72px; background: #b3261e; color: #fff; font-size: 16px; font-weight: 600; padding: 7px 14px; border-radius: 999px; white-space: nowrap">Testa di estrusione</span></div>
+<div ref="{{tag1}}" class="tag" style="position: absolute; left: 50%; top: 40%; pointer-events: none; transition: opacity .3s"><span style="position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border-radius: 50%; background: #b3261e; border: 2px solid #fff"></span><span style="position: absolute; left: 0; bottom: 2px; width: 1.5px; height: 46px; background: #b3261e"></span><span style="position: absolute; left: -18px; bottom: 48px; background: #b3261e; color: #fff; font-size: 16px; font-weight: 600; padding: 7px 14px; border-radius: 999px; white-space: nowrap">Torretta rotante</span></div>
+<div ref="{{tag2}}" class="tag" style="position: absolute; left: 75%; top: 40%; pointer-events: none; transition: opacity .3s"><span style="position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border-radius: 50%; background: #b3261e; border: 2px solid #fff"></span><span style="position: absolute; left: 0; bottom: 2px; width: 1.5px; height: 60px; background: #b3261e"></span><span style="position: absolute; left: -18px; bottom: 62px; background: #b3261e; color: #fff; font-size: 16px; font-weight: 600; padding: 7px 14px; border-radius: 999px; white-space: nowrap">Pannello operatore</span></div>
+<div style="position: relative; pointer-events: none; padding: 112px clamp(20px, 5cqi, 72px) 0; display: flex; flex-wrap: wrap; gap: 14px 72px; align-items: flex-end; justify-content: space-between">
+<div style="display: flex; align-items: center; gap: 20px"><img src="@@b.png@@" alt="Famiglia soffiaggio" style="width: clamp(48px, 5cqi, 72px); height: clamp(48px, 5cqi, 72px); object-fit: contain"><h1 style="margin: 0; font-size: clamp(60px, 8.4cqi, 124px); line-height: .95; letter-spacing: -.045em; font-weight: 600">DiBlow</h1></div>
+<p style="margin: 0; font-size: clamp(18px, 1.5cqi, 22px); line-height: 1.4; max-width: 25em">Soffiatrice rotante a doppio stampo per particolari tecnici, come i tubi plastici degli elettrodomestici.</p>
+</div>
+<div style="position: relative; pointer-events: none; padding: 0 clamp(20px, 5cqi, 72px) 32px; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center">
+<div role="group" aria-label="Vista" class="seg" style="display: flex; gap: 4px; background: #ffffff; border-radius: 999px; padding: 5px; box-shadow: 0 6px 28px rgba(12, 16, 23, .1); pointer-events: auto">
+<button type="button" onClick="{{vDraw}}" aria-pressed="{{isDraw}}" style="background: {{bgDraw}}; color: {{fgDraw}}">Disegno</button>
+<button type="button" onClick="{{vBuild}}" aria-pressed="{{isBuild}}" style="background: {{bgBuild}}; color: {{fgBuild}}">Macchina</button>
+<button type="button" onClick="{{vEx}}" aria-pressed="{{isEx}}" style="background: {{bgEx}}; color: {{fgEx}}">Esploso</button>
+</div>
+
+</div>
+</div>
+</section>
+

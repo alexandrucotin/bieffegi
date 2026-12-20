@@ -1,0 +1,48 @@
+=== title Bieffegi, scheda SeriLin
+=== nav Macchine
+=== state v: 'build', n: 3
+=== product
+      anchors: ['uv', 'screen', 'hmi'], opt: { model: 'serilin', modelOpt: { colors: 3 }, zoom: 1.06, zoomTall: .78, shiftY: -.17 }
+=== init
+    this.product();
+    const col = (n) => () => { if (n === this.state.n) return; this.setState({ n }); if (this.s) { if (!this.sc.live) { this.setState({ v: 'build' }); this.s.setExplode(0); } this.s.setModel('serilin', { colors: n }); } };
+    this.c2 = col(2); this.c3 = col(3);
+=== body
+@include _stage_SeriLin.html
+<section aria-label="Dati principali" style="background: #1a3c72; color: #fff; padding: clamp(64px, 7cqi, 104px) $px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px 40px">
+<p data-rv="" style="margin: 0; display: flex; flex-direction: column; gap: 6px"><strong style="font-size: clamp(48px, 5.2cqi, 78px); line-height: 1; font-weight: 600; letter-spacing: -.03em">54/min</strong><span style="color: #d5e0ee">flaconi cilindrici a tre colori</span></p>
+<p data-rv="" style="margin: 0; display: flex; flex-direction: column; gap: 6px"><strong style="font-size: clamp(48px, 5.2cqi, 78px); line-height: 1; font-weight: 600; letter-spacing: -.03em">22–123</strong><span style="color: #d5e0ee">mm di diametro o diagonale</span></p>
+<p data-rv="" style="margin: 0; display: flex; flex-direction: column; gap: 6px"><strong style="font-size: clamp(48px, 5.2cqi, 78px); line-height: 1; font-weight: 600; letter-spacing: -.03em">370</strong><span style="color: #d5e0ee">mm di lunghezza massima di stampa</span></p>
+<p data-rv="" style="margin: 0; display: flex; flex-direction: column; gap: 6px"><strong style="font-size: clamp(48px, 5.2cqi, 78px); line-height: 1; font-weight: 600; letter-spacing: -.03em">10.000</strong><span style="color: #d5e0ee">ricette di produzione in memoria</span></p>
+</section>
+
+<section style="background: #fff; $sec; $two; align-items: center">
+<div style="$frame; aspect-ratio: 4 / 3"><img data-par="" src="@@umi.jpg@@" alt="Pannello operatore con l’interfaccia UMI" style="$img; transform: scale(1.12)"></div>
+<div data-rv="" style="display: flex; flex-direction: column; gap: 22px"><h2 style="$h2">UMI, l’interfaccia che accompagna chi sta in linea.</h2><p style="margin: 0; max-width: 34em">L’abbiamo scritta noi, schermata per schermata. L’operatore viene guidato nell’avvio, nel cambio formato e nella diagnostica, così la formazione richiede meno tempo.</p><p style="margin: 0; max-width: 34em">Le ricette si creano a bordo macchina o da remoto con UMI WebView, e si condividono con le altre macchine compatibili.</p></div>
+</section>
+
+<section style="background: #fff; padding: 0 $px clamp(64px, 7cqi, 104px)">
+<h2 style="$h2; margin: 0 0 28px">Scheda tecnica</h2>
+<div style="overflow-x: auto"><table class="t" style="width: 100%"><tbody>
+<tr><th scope="row" style="width: 34%; $th">Materiali</th><td style="$td">Plastica, metallo, vetro</td></tr>
+<tr><th scope="row" style="width: 34%; $th">Formati</th><td style="$td">Cilindrici, conici, quadrangolari, ellittici</td></tr>
+<tr><th scope="row" style="width: 34%; $th">Altezza, collo compreso</th><td style="$td">Da 34 a 300 mm</td></tr>
+<tr><th scope="row" style="width: 34%; $th">Produzione media</th><td style="$td">Da 40 a 48 pezzi al minuto</td></tr>
+<tr><th scope="row" style="width: 34%; $th">Esportazione ricette</th><td style="$td">CSV, XML, JSON</td></tr>
+<tr><th scope="row" style="width: 34%; $th">Protocolli 4.0</th><td style="$td">Modbus TCP e OPC UA</td></tr>
+<tr><th scope="row" style="width: 34%; $th">Assistenza</th><td style="$td">Teleassistenza e visualizzazione da remoto</td></tr>
+</tbody></table></div>
+</section>
+
+<section style="background: #eef1f2; $sec; $two; align-items: center">
+<div data-rv="" style="display: flex; flex-direction: column; gap: 22px; align-items: flex-start"><h2 style="$h2">RoboLoader la carica da solo.</h2><p style="margin: 0; max-width: 34em">Il caricatore robotizzato si integra con SeriLin e con UMI. Lavora con diametri da 30 a 120 mm e si attrezza in meno di 5 minuti.</p><a href="Macchine.dc.html" style="font-weight: 600; padding: 10px 0">Guarda tutta la gamma</a></div>
+<div style="$frame; aspect-ratio: 4 / 3"><img data-par="" src="@@loader.jpg@@" alt="RoboLoader mentre preleva un flacone bianco" style="$img; transform: scale(1.12)"></div>
+</section>
+
+<section style="background: #0c1017; color: #eef1f2; padding: clamp(80px, 10cqi, 152px) $px; display: flex; flex-wrap: wrap; gap: 28px 64px; align-items: center; justify-content: space-between">
+<h2 style="$h2; max-width: 11em">Mandaci il tuo flacone, vediamo come stamparlo.</h2>
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><a class="cta" href="Contatti.dc.html" style="$btn; background: #fff; color: #1a3c72">Raccontaci il progetto</a><a href="Macchine.dc.html" style="color: #a5d8f7; font-weight: 600; padding: 10px 0">Confronta le altre macchine</a></div>
+</section>
+=== methods
+=== vals
+    return { ...this.productVals(), c2: this.c2, c3: this.c3, is2: this.state.n === 2, is3: this.state.n === 3, bg2: this.state.n === 2 ? '#1a3c72' : '#ffffff', fg2: this.state.n === 2 ? '#ffffff' : '#1a3c72', bg3: this.state.n === 3 ? '#1a3c72' : '#ffffff', fg3: this.state.n === 3 ? '#ffffff' : '#1a3c72', size: (this.state.n === 3 ? '6300' : '4700') + ' × 1200 × 2000 mm' };

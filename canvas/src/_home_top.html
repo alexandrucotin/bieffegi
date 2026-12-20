@@ -1,0 +1,47 @@
+<section id="top" class="pin" data-k="hero" style="--n: 3">
+<div class="stk" data-k="heroBox" style="display: flex; background: #0c1017; color: #ffffff">
+<canvas ref="{{heroRef}}" role="img" aria-label="Soffiatrice DiBlow in 3D: prima schizzo, poi disegno tecnico, poi macchina in funzione" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<div class="herotxt" style="position: relative; pointer-events: none; display: flex; flex-direction: column; justify-content: center; gap: 24px; padding: 112px clamp(20px, 5cqi, 72px) 40px; width: 100%; box-sizing: border-box">
+<h1 style="margin: 0; display: flex; flex-direction: column; align-items: flex-start; font-family: Cardo, Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(68px, min(12cqi, calc(var(--sh, 860px) * .19)), 184px); line-height: .92; letter-spacing: -.02em">
+<button class="word" data-w="0" type="button" onClick="{{goThink}}" style="pointer-events: auto; padding: 0 .06em .06em 0; opacity: .45">Think.</button>
+<button class="word" data-w="1" type="button" onClick="{{goDraw}}" style="pointer-events: auto; padding: 0 .06em .06em 0; opacity: .45">Draw.</button>
+<button class="word" data-w="2" type="button" onClick="{{goBuild}}" style="pointer-events: auto; padding: 0 .06em .06em 0; opacity: 1">Build.</button>
+</h1>
+<div style="display: grid; max-width: 420px; font-size: clamp(18px, 1.6cqi, 22px); line-height: 1.4">
+<p data-t="0" style="margin: 0; grid-area: 1 / 1; opacity: 0">Partiamo dal pezzo che devi produrre, non da un catalogo.</p>
+<p data-t="1" style="margin: 0; grid-area: 1 / 1; opacity: 0">Meccanica e software nascono nello stesso ufficio tecnico, il nostro.</p>
+<p data-t="2" style="margin: 0; grid-area: 1 / 1; opacity: 1">Macchine automatiche per soffiaggio, serigrafia e confezionamento. Oltre cento installate, in Italia e all’estero.</p>
+</div>
+<div style="pointer-events: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px"><a class="cta" data-k="heroCta" href="Contatti.dc.html" style="display: inline-block; background: #ffffff; color: #1a3c72; text-decoration: none; font-weight: 600; padding: 16px 28px; border-radius: 999px">Raccontaci il progetto</a><span class="hint" data-k="hint" style="font-weight: 500">Scorri per costruirla</span></div>
+</div>
+</div>
+</section>
+
+<section id="macchine" class="pin" data-k="mac" style="--n: 3; background: #eef1f2">
+<div class="stk" style="display: flex; background: #eef1f2">
+<canvas ref="{{stageRef}}" role="img" aria-label="Modello 3D della macchina selezionata, trascina per ruotarlo" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<div class="mtxt" style="position: relative; pointer-events: none; box-sizing: border-box; width: 100%; padding: 120px clamp(20px, 5cqi, 72px) 56px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px">
+<h2 style="margin: 0; font-size: clamp(34px, 4cqi, 60px); line-height: 1.04; letter-spacing: -.03em; font-weight: 600; max-width: 9em; text-wrap: balance">Tre famiglie di macchine. Scegli cosa devi fare.</h2>
+<div style="position: relative; pointer-events: auto; max-width: 430px; padding-left: 28px; display: flex; flex-direction: column; gap: 6px">
+<span aria-hidden="true" style="position: absolute; left: 0; top: 8px; bottom: 8px; width: 3px; border-radius: 3px; background: #c6ced3"><span data-k="bar" style="display: block; width: 3px; height: 100%; border-radius: 3px; background: #1a3c72; transform-origin: top; transform: scaleY(.333)"></span></span>
+<button class="mach" type="button" onClick="{{pickB}}" aria-pressed="{{isB}}" style="display: flex; align-items: center; gap: 16px; padding: 8px 0; opacity: {{oB}}"><img src="@@b.png@@" alt="" style="width: 44px; height: 44px; object-fit: contain"><span style="font-size: clamp(28px, 2.8cqi, 40px); font-weight: 600; letter-spacing: -.02em; line-height: 1.1">Soffiare</span></button>
+<sc-if value="{{isB}}" hint-placeholder-val="{{ true }}"><div style="padding: 0 0 12px 60px"><p style="margin: 0"><strong>DiBlow</strong>, rotante a doppio stampo per particolari tecnici come i tubi degli elettrodomestici. In gamma anche MonoBlow.</p><a href="DiBlow.dc.html" style="display: inline-block; font-weight: 600; padding: 10px 0">Apri la scheda DiBlow</a></div></sc-if>
+<button class="mach" type="button" onClick="{{pickS}}" aria-pressed="{{isS}}" style="display: flex; align-items: center; gap: 16px; padding: 8px 0; opacity: {{oS}}"><img src="@@s.png@@" alt="" style="width: 44px; height: 44px; object-fit: contain"><span style="font-size: clamp(28px, 2.8cqi, 40px); font-weight: 600; letter-spacing: -.02em; line-height: 1.1">Stampare</span></button>
+<sc-if value="{{isS}}" hint-placeholder-val="{{ false }}"><div style="padding: 0 0 12px 60px"><p style="margin: 0"><strong>SeriLin</strong>, serigrafica lineare a 2 o 3 colori su plastica, metallo e vetro. In gamma anche RoboLoader e UVDryer.</p><a href="SeriLin.dc.html" style="display: inline-block; font-weight: 600; padding: 10px 0">Apri la scheda SeriLin</a></div></sc-if>
+<button class="mach" type="button" onClick="{{pickP}}" aria-pressed="{{isP}}" style="display: flex; align-items: center; gap: 16px; padding: 8px 0; opacity: {{oP}}"><img src="@@p.png@@" alt="" style="width: 44px; height: 44px; object-fit: contain"><span style="font-size: clamp(28px, 2.8cqi, 40px); font-weight: 600; letter-spacing: -.02em; line-height: 1.1">Confezionare</span></button>
+<sc-if value="{{isP}}" hint-placeholder-val="{{ false }}"><div style="padding: 0 0 12px 60px"><p style="margin: 0"><strong>ObliPack</strong>, confezionatrice obliqua per minuteria meccanica e componenti per mobili. In gamma anche Mini e Bench.</p><a href="ObliPack.dc.html" style="display: inline-block; font-weight: 600; padding: 10px 0">Apri la scheda ObliPack</a></div></sc-if>
+</div>
+</div>
+</div>
+</section>
+
+<section class="pin" data-k="num" aria-label="SeriLin in numeri" style="--n: 2; background: #eef1f2">
+<div class="stk" style="color: #ffffff">
+<div data-k="photo" style="position: absolute; inset: 0; overflow: hidden; background: #0c1017"><img data-k="photoImg" src="@@stampa.jpg@@" alt="SeriLin mentre stampa un flacone: telaio, racla e inchiostri" style="width: 100%; height: 100%; object-fit: cover; display: block"><div data-k="scrim" style="position: absolute; inset: 0; background: #0c1017; opacity: .68"></div></div>
+<div data-k="numTxt" style="position: absolute; left: clamp(20px, 5cqi, 72px); right: clamp(20px, 5cqi, 72px); bottom: clamp(40px, 5cqi, 72px); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 56px">
+<p style="margin: 0; font-size: clamp(150px, 27cqi, 420px); line-height: .76; font-weight: 600; letter-spacing: -.06em; font-variant-numeric: tabular-nums"><span data-k="count">54</span></p>
+<div style="max-width: 440px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><p style="margin: 0; font-size: clamp(21px, 2cqi, 28px); line-height: 1.28">flaconi al minuto, a tre colori. Asciugatura UV LED e motori brushless, per consumare poco anche a pieno ritmo.</p><a href="SeriLin.dc.html" style="color: #a5d8f7; font-weight: 600; padding: 8px 0">Apri la scheda SeriLin</a></div>
+</div>
+</div>
+</section>
+

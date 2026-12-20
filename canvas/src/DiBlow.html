@@ -1,0 +1,49 @@
+=== title Bieffegi, scheda DiBlow
+=== nav Macchine
+=== state v: 'build'
+=== product
+      anchors: ['head', 'turret', 'hmi'], opt: { model: 'diblow', zoom: .8, zoomTall: .78, shiftY: -.13 }, back: .12
+=== init
+    this.product();
+=== body
+@include _stage_DiBlow.html
+<section style="background: #fff; $sec; $two; align-items: center">
+<div style="$frame; aspect-ratio: 4 / 3"><img data-par="" src="@@soffiatrice.jpg@@" alt="Particolare della soffiatrice: struttura gialla e testa in acciaio" style="$img; transform: scale(1.12)"></div>
+<div data-rv="" style="display: flex; flex-direction: column; gap: 22px"><h2 style="$h2">Una stazione soffia, l’altra scarica.</h2><p style="margin: 0; max-width: 34em">Due stampi lavorano sulla stessa torretta. Mentre uno è sotto la testa di estrusione, dall’altro si toglie il pezzo finito.</p><p style="margin: 0; max-width: 34em">È pensata per il soffiaggio tecnico: particolari come i tubi plastici degli elettrodomestici.</p></div>
+</section>
+
+<section style="background: #fff; padding: 0 $px clamp(72px, 8.5cqi, 132px)">
+<h2 style="$h2; margin-bottom: clamp(28px, 3.4cqi, 48px)">Un ciclo, tre momenti.</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 36px 32px">
+<li data-rv="" style="display: flex; flex-direction: column; gap: 10px; border-top: 3px solid #1a3c72; padding-top: 20px"><h3 style="$h3">Estrude</h3><p style="margin: 0; color: #48525a; max-width: 26em">Dalla testa scende il tubo di plastica calda, tra le due metà dello stampo aperto.</p></li>
+<li data-rv="" style="display: flex; flex-direction: column; gap: 10px; border-top: 3px solid #1a3c72; padding-top: 20px"><h3 style="$h3">Soffia</h3><p style="margin: 0; color: #48525a; max-width: 26em">Lo stampo si chiude e l’aria porta la plastica contro le pareti, fino alla forma finale.</p></li>
+<li data-rv="" style="display: flex; flex-direction: column; gap: 10px; border-top: 3px solid #1a3c72; padding-top: 20px"><h3 style="$h3">Ruota</h3><p style="margin: 0; color: #48525a; max-width: 26em">La torretta gira: il pezzo esce e il secondo stampo è già pronto sotto la testa.</p></li>
+</ol>
+</section>
+
+<section style="background: #1a3c72; color: #fff; $sec; $two; align-items: center">
+<div data-rv="" style="display: flex; flex-direction: column; gap: 22px"><h2 style="$h2">Nata nel 2013, da un cliente che voleva di più.</h2><p style="$lead">Era il progetto più grande mai affrontato da una Bieffegi ancora molto giovane. Oggi è la macchina simbolo della gamma.</p></div>
+<div style="$frame; aspect-ratio: 4 / 3"><img data-par="" src="@@camion.jpg@@" alt="Una soffiatrice blu e gialla caricata su un camion, pronta per la consegna" style="$img; transform: scale(1.12)"></div>
+</section>
+
+<section style="background: #fff; padding: clamp(72px, 8.5cqi, 132px) $px clamp(64px, 7cqi, 104px)">
+<h2 style="$h2; margin: 0 0 28px">Scheda tecnica</h2>
+<div style="overflow-x: auto"><table class="t" style="width: 100%"><tbody>
+<tr><th scope="row" style="width: 34%; $th">Tipo</th><td style="$td">Soffiatrice rotante a doppio stampo singolo</td></tr>
+<tr><th scope="row" style="width: 34%; $th">Impiego</th><td style="$td">Soffiaggio di particolari tecnici</td></tr>
+<tr><th scope="row" style="width: 34%; $th">Produzione oraria</th><td style="$td"><span style="$todo">da completare</span></td></tr>
+<tr><th scope="row" style="width: 34%; $th">Dimensioni massime del pezzo</th><td style="$td"><span style="$todo">da completare</span></td></tr>
+<tr><th scope="row" style="width: 34%; $th">Materiali lavorabili</th><td style="$td"><span style="$todo">da completare</span></td></tr>
+<tr><th scope="row" style="width: 34%; $th">Forza di chiusura</th><td style="$td"><span style="$todo">da completare</span></td></tr>
+<tr><th scope="row" style="width: 34%; $th">Potenza installata</th><td style="$td"><span style="$todo">da completare</span></td></tr>
+<tr><th scope="row" style="width: 34%; $th">Ingombro</th><td style="$td"><span style="$todo">da completare</span></td></tr>
+</tbody></table></div>
+</section>
+
+<section style="background: #0c1017; color: #eef1f2; padding: clamp(80px, 10cqi, 152px) $px; display: flex; flex-wrap: wrap; gap: 28px 64px; align-items: center; justify-content: space-between">
+<h2 style="$h2; max-width: 11em">Che pezzo devi soffiare?</h2>
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><a class="cta" href="Contatti.dc.html" style="$btn; background: #fff; color: #1a3c72">Raccontaci il progetto</a><a href="Macchine.dc.html" style="color: #a5d8f7; font-weight: 600; padding: 10px 0">Confronta le altre macchine</a></div>
+</section>
+=== methods
+=== vals
+    return { ...this.productVals() };

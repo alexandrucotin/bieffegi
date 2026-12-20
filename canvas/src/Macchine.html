@@ -1,0 +1,77 @@
+=== title Bieffegi, macchine
+=== nav Macchine
+=== state f: 'a'
+=== init
+    this.els = {}; const ref = (k) => (el) => { this.els[k] = el; };
+    this.cB = ref('b'); this.cS = ref('s'); this.cP = ref('p');
+    const f = (v) => () => this.setState({ f: v });
+    this.fA = f('a'); this.fB = f('b'); this.fS = f('s'); this.fP = f('p');
+=== body
+<section style="padding: clamp(136px, 13cqi, 200px) $px clamp(20px, 3cqi, 40px); display: flex; flex-direction: column; gap: 32px; align-items: flex-start">
+<h1 style="$h1">Nove macchine, tre famiglie.</h1>
+<p style="$lead">Parti da quello che devi fare. Se la macchina che ti serve non c’è, la progettiamo insieme.</p>
+<div role="group" aria-label="Filtra per famiglia" class="seg" style="$tab; flex-wrap: wrap; border-radius: 30px">
+<button type="button" onClick="{{fA}}" aria-pressed="{{pA}}" style="background: {{bgA}}; color: {{fgA}}">Tutte</button>
+<button type="button" onClick="{{fB}}" aria-pressed="{{pB}}" style="background: {{bgB}}; color: {{fgB}}">Soffiare</button>
+<button type="button" onClick="{{fS}}" aria-pressed="{{pS}}" style="background: {{bgS}}; color: {{fgS}}">Stampare</button>
+<button type="button" onClick="{{fP}}" aria-pressed="{{pP}}" style="background: {{bgP}}; color: {{fgP}}">Confezionare</button>
+</div>
+</section>
+
+<section id="soffiare" style="display: {{dB}}; padding: clamp(40px, 5cqi, 72px) $px">
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: clamp(20px, 2.4cqi, 36px)"><img src="@@b.png@@" alt="" style="width: clamp(48px, 5cqi, 72px); height: clamp(48px, 5cqi, 72px); object-fit: contain"><h2 style="$h2">Soffiare</h2></div>
+<div style="$two; align-items: center; gap: 24px clamp(36px, 5cqi, 72px)">
+<div style="position: relative; height: clamp(320px, 40cqi, 560px); background: #ffffff; border-radius: 24px; overflow: hidden"><canvas ref="{{cB}}" role="img" aria-label="DiBlow in 3D, trascina per ruotarla" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas></div>
+<div style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start"><h3 style="margin: 0; font-size: clamp(34px, 3.6cqi, 54px); line-height: 1.05; letter-spacing: -.03em; font-weight: 600">DiBlow</h3><p style="$lead">Soffiatrice rotante a doppio stampo per particolari tecnici, come i tubi plastici degli elettrodomestici.</p><ul style="margin: 0; padding: 0; list-style: none; color: #48525a"><li style="padding: 4px 0"><strong>Doppio stampo</strong> su torretta rotante</li><li style="padding: 4px 0"><strong>Dal 2013</strong> la macchina di punta della gamma</li></ul><a class="cta" href="DiBlow.dc.html" style="$btn; background: #1a3c72; color: #ffffff">Apri la scheda DiBlow</a></div>
+</div>
+<div style="margin-top: clamp(28px, 3cqi, 44px); border-bottom: 1px solid #c6ced3">
+<a class="row prow" href="Contatti.dc.html" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1.2fr) auto; gap: 24px; align-items: baseline; padding: 22px 20px; margin: 0 -20px; border-top: 1px solid #c6ced3; border-radius: 4px; color: #0c1017; text-decoration: none"><strong style="$h3">MonoBlow</strong><span style="color: #48525a">Soffiatrice tecnica</span><span style="color: #48525a"><span style="$todo">Dati da completare</span></span><span style="color: #1a3c72; font-weight: 600">Chiedi informazioni</span></a>
+</div>
+</section>
+
+<section id="stampare" style="display: {{dS}}; padding: clamp(40px, 5cqi, 72px) $px">
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: clamp(20px, 2.4cqi, 36px)"><img src="@@s.png@@" alt="" style="width: clamp(48px, 5cqi, 72px); height: clamp(48px, 5cqi, 72px); object-fit: contain"><h2 style="$h2">Stampare</h2></div>
+<div style="$two; align-items: center; gap: 24px clamp(36px, 5cqi, 72px)">
+<div style="position: relative; height: clamp(320px, 40cqi, 560px); background: #ffffff; border-radius: 24px; overflow: hidden"><canvas ref="{{cS}}" role="img" aria-label="SeriLin in 3D, trascina per ruotarla" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas></div>
+<div style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start"><h3 style="margin: 0; font-size: clamp(34px, 3.6cqi, 54px); line-height: 1.05; letter-spacing: -.03em; font-weight: 600">SeriLin</h3><p style="$lead">Serigrafica lineare full electric a 2 o 3 colori, su plastica, metallo e vetro.</p><ul style="margin: 0; padding: 0; list-style: none; color: #48525a"><li style="padding: 4px 0"><strong>Fino a 54</strong> pezzi al minuto</li><li style="padding: 4px 0"><strong>Da 22 a 123 mm</strong> di diametro</li></ul><a class="cta" href="SeriLin.dc.html" style="$btn; background: #1a3c72; color: #ffffff">Apri la scheda SeriLin</a></div>
+</div>
+<div style="margin-top: clamp(28px, 3cqi, 44px); border-bottom: 1px solid #c6ced3">
+<a class="row prow" href="Contatti.dc.html" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1.2fr) auto; gap: 24px; align-items: baseline; padding: 22px 20px; margin: 0 -20px; border-top: 1px solid #c6ced3; border-radius: 4px; color: #0c1017; text-decoration: none"><strong style="$h3">RoboLoader</strong><span style="color: #48525a">Caricatore robotizzato per macchine serigrafiche</span><span style="color: #48525a">Diametri da 30 a 120 mm, attrezzaggio in meno di 5 minuti</span><span style="color: #1a3c72; font-weight: 600">Chiedi informazioni</span></a>
+<a class="row prow" href="Contatti.dc.html" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1.2fr) auto; gap: 24px; align-items: baseline; padding: 22px 20px; margin: 0 -20px; border-top: 1px solid #c6ced3; border-radius: 4px; color: #0c1017; text-decoration: none"><strong style="$h3">UVDryer</strong><span style="color: #48525a">Asciugatore UV</span><span style="color: #48525a"><span style="$todo">Dati da completare</span></span><span style="color: #1a3c72; font-weight: 600">Chiedi informazioni</span></a>
+<a class="row prow" href="Contatti.dc.html" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1.2fr) auto; gap: 24px; align-items: baseline; padding: 22px 20px; margin: 0 -20px; border-top: 1px solid #c6ced3; border-radius: 4px; color: #0c1017; text-decoration: none"><strong style="$h3">UVDryer Mini</strong><span style="color: #48525a">Asciugatore UV, versione Mini</span><span style="color: #48525a"><span style="$todo">Dati da completare</span></span><span style="color: #1a3c72; font-weight: 600">Chiedi informazioni</span></a>
+</div>
+</section>
+
+<section id="confezionare" style="display: {{dP}}; padding: clamp(40px, 5cqi, 72px) $px">
+<div style="display: flex; align-items: center; gap: 20px; margin-bottom: clamp(20px, 2.4cqi, 36px)"><img src="@@p.png@@" alt="" style="width: clamp(48px, 5cqi, 72px); height: clamp(48px, 5cqi, 72px); object-fit: contain"><h2 style="$h2">Confezionare</h2></div>
+<div style="$two; align-items: center; gap: 24px clamp(36px, 5cqi, 72px)">
+<div style="position: relative; height: clamp(320px, 40cqi, 560px); background: #ffffff; border-radius: 24px; overflow: hidden"><canvas ref="{{cP}}" role="img" aria-label="ObliPack in 3D, trascina per ruotarla" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas></div>
+<div style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start"><h3 style="margin: 0; font-size: clamp(34px, 3.6cqi, 54px); line-height: 1.05; letter-spacing: -.03em; font-weight: 600">ObliPack</h3><p style="$lead">Confezionatrice obliqua per linee manuali, con nastro di ritorno per i sacchetti pronti.</p><ul style="margin: 0; padding: 0; list-style: none; color: #48525a"><li style="padding: 4px 0"><strong>Fino a 40</strong> confezioni al minuto</li><li style="padding: 4px 0"><strong>Altezza e inclinazione</strong> regolabili</li></ul><a class="cta" href="ObliPack.dc.html" style="$btn; background: #1a3c72; color: #ffffff">Apri la scheda ObliPack</a></div>
+</div>
+<div style="margin-top: clamp(28px, 3cqi, 44px); border-bottom: 1px solid #c6ced3">
+<a class="row prow" href="ObliPack.dc.html" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1.2fr) auto; gap: 24px; align-items: baseline; padding: 22px 20px; margin: 0 -20px; border-top: 1px solid #c6ced3; border-radius: 4px; color: #0c1017; text-decoration: none"><strong style="$h3">ObliPack Mini</strong><span style="color: #48525a">Compatta, entra nelle linee che hai già</span><span style="color: #48525a">1150 × 865 mm, altezza da 1100 a 1500 mm</span><span style="color: #1a3c72; font-weight: 600">Confronta</span></a>
+<a class="row prow" href="ObliPack.dc.html" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1.2fr) auto; gap: 24px; align-items: baseline; padding: 22px 20px; margin: 0 -20px; border-top: 1px solid #c6ced3; border-radius: 4px; color: #0c1017; text-decoration: none"><strong style="$h3">ObliPack Bench</strong><span style="color: #48525a">Con banco e separatori per controllare e contare i pezzi</span><span style="color: #48525a">1300 × 1550 × 1200 mm</span><span style="color: #1a3c72; font-weight: 600">Confronta</span></a>
+</div>
+</section>
+
+<section style="background: #1a3c72; color: #fff; $sec; margin-top: clamp(32px, 4cqi, 64px); display: flex; flex-wrap: wrap; gap: 28px 64px; align-items: center; justify-content: space-between">
+<h2 data-say="" style="$h2; max-width: 12em"><span>Non</span> <span>trovi</span> <span>la</span> <span>tua?</span> <span>Le</span> <span>nostre</span> <span>sono</span> <span>nate</span> <span>così.</span></h2>
+<a class="cta" href="Contatti.dc.html" style="$btn; background: #fff; color: #1a3c72">Raccontaci il progetto</a>
+</section>
+=== methods
+  setup() {
+    const o = { phase: 2, wire: '#1a3c72', shiftY: -.02, tallAt: .2 };
+    this.m3 = { b: this.mount(this.els.b, { model: 'diblow', zoom: .92, ...o }), s: this.mount(this.els.s, { model: 'serilin', zoom: .8, ...o }), p: this.mount(this.els.p, { model: 'oblipack', zoom: .9, ...o }) };
+  }
+  onLive(live) { if (!live) Object.values(this.m3).forEach((m) => { m.cam(0, 0, 1); m.setPhase(2); }); }
+  // Each machine goes from drawing to solid while its panel scrolls into view.
+  frame({ enter, damp }) {
+    const { ss } = window.BFG3D;
+    Object.keys(this.m3).forEach((k) => { const q = damp('m' + k, enter(this.els[k])); this.m3[k].scrub(1 + ss(.35, .8, q)); this.m3[k].cam(.5 - q * .5, 0, 1); });
+  }
+=== vals
+    const v = this.state.f, bg = (b) => (b ? '#1a3c72' : '#ffffff'), fg = (b) => (b ? '#ffffff' : '#1a3c72'), d = (k) => (v === 'a' || v === k ? 'block' : 'none');
+    return {
+      cB: this.cB, cS: this.cS, cP: this.cP, fA: this.fA, fB: this.fB, fS: this.fS, fP: this.fP, dB: d('b'), dS: d('s'), dP: d('p'),
+      pA: v === 'a', pB: v === 'b', pS: v === 's', pP: v === 'p', bgA: bg(v === 'a'), fgA: fg(v === 'a'), bgB: bg(v === 'b'), fgB: fg(v === 'b'), bgS: bg(v === 's'), fgS: fg(v === 's'), bgP: bg(v === 'p'), fgP: fg(v === 'p')
+    };

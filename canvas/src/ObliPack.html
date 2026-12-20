@@ -1,0 +1,43 @@
+=== title Bieffegi, scheda ObliPack
+=== nav Macchine
+=== state v: 'build'
+=== product
+      anchors: ['hopper', 'roll', 'belt'], opt: { model: 'oblipack', zoom: .76, zoomTall: .74, shiftX: -.12, shiftY: -.2, shiftYTall: -.06 }, back: .1
+=== init
+    this.product();
+=== body
+@include _stage_ObliPack.html
+<section aria-label="Dati principali" style="background: #1a3c72; color: #fff; padding: clamp(64px, 7cqi, 104px) $px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 32px 40px">
+<p data-rv="" style="margin: 0; display: flex; flex-direction: column; gap: 6px"><strong style="font-size: clamp(48px, 5.2cqi, 78px); line-height: 1; font-weight: 600; letter-spacing: -.03em">40/min</strong><span style="color: #d5e0ee">confezioni, velocità massima</span></p>
+<p data-rv="" style="margin: 0; display: flex; flex-direction: column; gap: 6px"><strong style="font-size: clamp(48px, 5.2cqi, 78px); line-height: 1; font-weight: 600; letter-spacing: -.03em">2 kW</strong><span style="color: #d5e0ee">di potenza</span></p>
+<p data-rv="" style="margin: 0; display: flex; flex-direction: column; gap: 6px"><strong style="font-size: clamp(48px, 5.2cqi, 78px); line-height: 1; font-weight: 600; letter-spacing: -.03em">8 bar</strong><span style="color: #d5e0ee">di aria compressa</span></p>
+</section>
+
+<section style="background: #fff; $sec">
+<h2 style="$h2; margin-bottom: 14px">Tre versioni, la stessa velocità.</h2>
+<p style="$lead; color: #48525a; margin-bottom: 36px">Cambia lo spazio che hai e come lavora chi sta in linea.</p>
+<div style="overflow-x: auto"><table class="t" style="width: 100%; min-width: 760px"><tbody>
+<tr><td style="$td; border-top: 0"></td><th scope="col" style="$td; border-top: 0; text-align: left; font-size: 22px; font-weight: 600; letter-spacing: -.01em">ObliPack</th><th scope="col" style="$td; border-top: 0; text-align: left; font-size: 22px; font-weight: 600; letter-spacing: -.01em">Mini</th><th scope="col" style="$td; border-top: 0; text-align: left; font-size: 22px; font-weight: 600; letter-spacing: -.01em">Bench</th></tr>
+<tr><th scope="row" style="$th">Quando sceglierla</th><td style="$td">Linee di confezionamento manuale</td><td style="$td">Linee che esistono già, con poco spazio</td><td style="$td">Quando i pezzi vanno controllati e contati</td></tr>
+<tr><th scope="row" style="$th">In più</th><td style="$td">Nastro di ritorno dei sacchetti</td><td style="$td">Ingombro ridotto</td><td style="$td">Ampio banco con separatori</td></tr>
+<tr><th scope="row" style="$th">Velocità massima</th><td style="$td">40 confezioni al minuto</td><td style="$td">40 confezioni al minuto</td><td style="$td">40 confezioni al minuto</td></tr>
+<tr><th scope="row" style="$th">Materiale</th><td style="$td">Politene monopiegato</td><td style="$td">Politene monopiegato</td><td style="$td">Politene monopiegato</td></tr>
+<tr><th scope="row" style="$th">Lunghezza</th><td style="$td">1500 mm</td><td style="$td">1150 mm</td><td style="$td">1300 mm</td></tr>
+<tr><th scope="row" style="$th">Larghezza</th><td style="$td">1560 mm</td><td style="$td">865 mm</td><td style="$td">1550 mm</td></tr>
+<tr><th scope="row" style="$th">Altezza</th><td style="$td">1100 mm</td><td style="$td">Da 1100 a 1500 mm</td><td style="$td">1200 mm</td></tr>
+<tr><th scope="row" style="$th">Altezza e inclinazione</th><td style="$td">Regolabili</td><td style="$td">Regolabili</td><td style="$td">Regolabili</td></tr>
+</tbody></table></div>
+</section>
+
+<section style="background: #1a3c72; color: #fff; $sec; $two; align-items: end">
+<h2 data-say="" style="$h2"><span>Perché</span> <span>obliqua?</span> <span>Il</span> <span>pezzo</span> <span>scivola</span> <span>da</span> <span>solo</span> <span>nella</span> <span>busta.</span></h2>
+<p style="$lead">L’inclinazione accompagna il pezzo nel sacchetto. L’operatore regola altezza e angolo in base a quello che sta confezionando.</p>
+</section>
+
+<section style="background: #0c1017; color: #eef1f2; padding: clamp(80px, 10cqi, 152px) $px; display: flex; flex-wrap: wrap; gap: 28px 64px; align-items: center; justify-content: space-between">
+<h2 style="$h2; max-width: 11em">Che cosa devi confezionare?</h2>
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><a class="cta" href="Contatti.dc.html" style="$btn; background: #fff; color: #1a3c72">Raccontaci il progetto</a><a href="Macchine.dc.html" style="color: #a5d8f7; font-weight: 600; padding: 10px 0">Confronta le altre macchine</a></div>
+</section>
+=== methods
+=== vals
+    return { ...this.productVals() };

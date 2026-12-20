@@ -1,0 +1,48 @@
+=== title Bieffegi, contatti
+=== nav Contatti
+=== state need: 'stampare', mat: 'plastica', piece: '', qty: ''
+=== init
+    const set = (k, v) => () => this.setState({ [k]: v }), type = (k) => (e) => this.setState({ [k]: e.target.value });
+    this.sN0 = set('need', 'soffiare'); this.sN1 = set('need', 'stampare'); this.sN2 = set('need', 'confezionare'); this.sN3 = set('need', 'progettare');
+    this.sM0 = set('mat', 'plastica'); this.sM1 = set('mat', 'vetro'); this.sM2 = set('mat', 'metallo'); this.sM3 = set('mat', 'altro materiale');
+    this.typePiece = type('piece'); this.typeQty = type('qty');
+=== body
+<section style="padding: clamp(136px, 13cqi, 200px) $px clamp(40px, 5cqi, 72px); display: flex; flex-direction: column; gap: 28px">
+<h1 style="$h1; max-width: 7em">Che pezzo devi produrre?</h1>
+<p style="$lead">Rispondi a quattro domande: prepariamo noi l’email, tu la controlli e la invii.</p>
+</section>
+
+<section style="padding: 0 $px clamp(72px, 8.5cqi, 132px); $two; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 36px">
+<fieldset style="margin: 0; padding: 0; border: 0; min-width: 0"><legend style="$h3; padding: 0; margin-bottom: 14px">Cosa devi fare?</legend><div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" onClick="{{sN0}}" aria-pressed="{{pN0}}" style="min-height: 52px; padding: 0 22px; font-weight: 600; border-radius: 999px; border: 1.5px solid #1a3c72; background: {{bgN0}}; color: {{fgN0}}">Soffiare</button><button type="button" onClick="{{sN1}}" aria-pressed="{{pN1}}" style="min-height: 52px; padding: 0 22px; font-weight: 600; border-radius: 999px; border: 1.5px solid #1a3c72; background: {{bgN1}}; color: {{fgN1}}">Stampare</button><button type="button" onClick="{{sN2}}" aria-pressed="{{pN2}}" style="min-height: 52px; padding: 0 22px; font-weight: 600; border-radius: 999px; border: 1.5px solid #1a3c72; background: {{bgN2}}; color: {{fgN2}}">Confezionare</button><button type="button" onClick="{{sN3}}" aria-pressed="{{pN3}}" style="min-height: 52px; padding: 0 22px; font-weight: 600; border-radius: 999px; border: 1.5px solid #1a3c72; background: {{bgN3}}; color: {{fgN3}}">Progettare</button></div></fieldset>
+<fieldset style="margin: 0; padding: 0; border: 0; min-width: 0"><legend style="$h3; padding: 0; margin-bottom: 14px">Con che materiale?</legend><div style="display: flex; flex-wrap: wrap; gap: 10px"><button type="button" onClick="{{sM0}}" aria-pressed="{{pM0}}" style="min-height: 52px; padding: 0 22px; font-weight: 600; border-radius: 999px; border: 1.5px solid #1a3c72; background: {{bgM0}}; color: {{fgM0}}">Plastica</button><button type="button" onClick="{{sM1}}" aria-pressed="{{pM1}}" style="min-height: 52px; padding: 0 22px; font-weight: 600; border-radius: 999px; border: 1.5px solid #1a3c72; background: {{bgM1}}; color: {{fgM1}}">Vetro</button><button type="button" onClick="{{sM2}}" aria-pressed="{{pM2}}" style="min-height: 52px; padding: 0 22px; font-weight: 600; border-radius: 999px; border: 1.5px solid #1a3c72; background: {{bgM2}}; color: {{fgM2}}">Metallo</button><button type="button" onClick="{{sM3}}" aria-pressed="{{pM3}}" style="min-height: 52px; padding: 0 22px; font-weight: 600; border-radius: 999px; border: 1.5px solid #1a3c72; background: {{bgM3}}; color: {{fgM3}}">Altro</button></div></fieldset>
+<label style="display: flex; flex-direction: column; gap: 14px"><span style="$h3">Che pezzo è?</span><input type="text" onInput="{{typePiece}}" placeholder="Flacone da 250 ml, altezza 180 mm" style="width: 100%; box-sizing: border-box; min-height: 54px; font: inherit; color: #0c1017; background: #ffffff; border: 1.5px solid #8d989f; border-radius: 14px; padding: 12px 16px"></label>
+<label style="display: flex; flex-direction: column; gap: 14px"><span style="$h3">Quanti al minuto?</span><input type="text" inputmode="numeric" onInput="{{typeQty}}" placeholder="40" style="width: 100%; box-sizing: border-box; min-height: 54px; font: inherit; color: #0c1017; background: #ffffff; border: 1.5px solid #8d989f; border-radius: 14px; padding: 12px 16px; max-width: 220px"></label>
+</div>
+<div style="background: #ffffff; border-radius: 24px; padding: clamp(24px, 3cqi, 44px); display: flex; flex-direction: column; gap: 24px; align-items: flex-start">
+<h2 style="$h3">La tua email</h2>
+<p aria-live="polite" style="margin: 0; white-space: pre-line; font-size: 20px; line-height: 1.5; overflow-wrap: anywhere">{{message}}</p>
+<a class="cta" href="{{mail}}" style="$btn; background: #1a3c72; color: #ffffff">Apri l’email pronta</a>
+<p style="margin: 0; color: #48525a; font-size: 16px">Si apre nel tuo programma di posta, dove puoi allegare un disegno o una foto.</p>
+</div>
+</section>
+
+<section style="background: #0c1017; color: #eef1f2; $sec; $two">
+<div style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start"><h2 style="$h2">Preferisci parlarne?</h2><a href="tel:+390456090167" style="color: #a5d8f7; font-size: clamp(30px, 3.6cqi, 54px); font-weight: 600; letter-spacing: -.02em; text-decoration: none; padding: 6px 0">+39 045 60 90 167</a><p style="margin: 0; color: #c3cad0">Dal lunedì al venerdì<br>8:30 – 12:30 e 14:00 – 18:00</p></div>
+<div style="display: flex; flex-direction: column; gap: 26px">
+<p style="margin: 0"><strong style="display: block">Ufficio vendite</strong><a href="mailto:sales@bieffegi-srl.it" style="color: #a5d8f7; display: inline-block; padding: 6px 0">sales@bieffegi-srl.it</a></p>
+<p style="margin: 0"><strong style="display: block">Informazioni generali</strong><a href="mailto:info@bieffegi-srl.it" style="color: #a5d8f7; display: inline-block; padding: 6px 0">info@bieffegi-srl.it</a></p>
+<p style="margin: 0"><strong style="display: block">Amministrazione</strong><a href="mailto:amministrazione@bieffegi-srl.it" style="color: #a5d8f7; display: inline-block; padding: 6px 0">amministrazione@bieffegi-srl.it</a></p>
+<p style="margin: 0"><strong style="display: block">Sede operativa</strong>Via Liguria 59, 37060 Lugagnano di Sona (VR)<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Liguria+59+Lugagnano+di+Sona" style="color: #a5d8f7; display: inline-block; padding: 6px 0">Apri la mappa</a></p>
+</div>
+</section>
+=== vals
+    const s = this.state, bg = (b) => (b ? '#1a3c72' : '#ffffff'), fg = (b) => (b ? '#ffffff' : '#1a3c72'), out = {};
+    ['soffiare', 'stampare', 'confezionare', 'progettare'].forEach((v, i) => { const on = s.need === v; out['sN' + i] = this['sN' + i]; out['pN' + i] = on; out['bgN' + i] = bg(on); out['fgN' + i] = fg(on); });
+    ['plastica', 'vetro', 'metallo', 'altro materiale'].forEach((v, i) => { const on = s.mat === v; out['sM' + i] = this['sM' + i]; out['pM' + i] = on; out['bgM' + i] = bg(on); out['fgM' + i] = fg(on); });
+    const lines = ['Buongiorno,', 'cerco una soluzione per ' + s.need + '.', 'Materiale: ' + s.mat + '.'];
+    if (s.piece.trim()) lines.push('Pezzo: ' + s.piece.trim() + '.');
+    if (s.qty.trim()) lines.push('Produzione richiesta: ' + s.qty.trim() + ' al minuto.');
+    lines.push('Possiamo fissare un incontro?');
+    const message = lines.join('\n');
+    return { ...out, typePiece: this.typePiece, typeQty: this.typeQty, message, mail: 'mailto:sales@bieffegi-srl.it?subject=' + encodeURIComponent('Richiesta: ' + s.need) + '&body=' + encodeURIComponent(message.replace(/\n/g, '\r\n')) };

@@ -1,0 +1,5 @@
+.DS_Store
+/canvas/project/
+/canvas/local/
+/canvas/dist/
+__pycache__/
